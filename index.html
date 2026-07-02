@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es" dir="ltr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+    <!-- SEO -->
+    <title>Caudal — Expediciones · Cañón del Atuel, San Rafael, Mendoza</title>
+    <meta name="description" content="Caudal: operador de excursiones en el Cañón del Atuel, San Rafael, Mendoza. Rafting, kayak, trekking, tirolesa y canyoning con guías certificados." />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#060610" />
+    <link rel="canonical" href="https://demo-excursiones-atuel.vercel.app" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Caudal — Expediciones · Cañón del Atuel" />
+    <meta property="og:description" content="Rafting, kayak, trekking, tirolesa y canyoning en el Cañón del Atuel. Guías certificados. San Rafael, Mendoza." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://demo-excursiones-atuel.vercel.app" />
+    <meta property="og:image" content="https://demo-excursiones-atuel.vercel.app/assets/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Caudal — Vista aérea del Cañón del Atuel con río turquesa, San Rafael, Mendoza." />
+    <meta property="og:site_name" content="Caudal" />
+    <meta property="og:locale" content="es_AR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Caudal — Expediciones Cañón del Atuel" />
+    <meta name="twitter:description" content="Rafting, kayak, trekking y más en el Cañón del Atuel. San Rafael, Mendoza." />
+    <meta name="twitter:image" content="https://demo-excursiones-atuel.vercel.app/assets/og-image.jpg" />
+
+    <!-- PWA manifest -->
+    <link rel="manifest" href="/manifest.json" />
+
+    <!-- Preload fuentes críticas self-hosted (NO Google Fonts CDN) -->
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/space-grotesk-latin.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/manrope-latin.woff2" />
+
+    <!-- Preload LCP — hero image -->
+    <link rel="preload" as="image" href="/assets/hero-bg.webp" fetchpriority="high" />
+
+    <!-- DNS prefetch para OpenStreetMap (mapa sin API key) -->
+    <link rel="dns-prefetch" href="https://www.openstreetmap.org" />
+    <link rel="dns-prefetch" href="https://tile.openstreetmap.org" />
+
+    <!-- JSON-LD — TouristAttraction / TravelAgency (datos ficticios demo) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["TravelAgency", "LocalBusiness"],
+      "name": "Caudal",
+      "alternateName": "Caudal Expediciones",
+      "description": "Operador de excursiones en el Cañón del Atuel. Rafting, kayak, trekking, tirolesa y canyoning con guías certificados. San Rafael, Mendoza.",
+      "url": "https://demo-excursiones-atuel.vercel.app",
+      "telephone": "+54-260-XXX-XXXX",
+      "email": "reservas@caudal.com.ar",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Ruta Provincial 173, acceso Cañón del Atuel",
+        "addressLocality": "San Rafael",
+        "addressRegion": "Mendoza",
+        "postalCode": "5600",
+        "addressCountry": "AR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -34.79,
+        "longitude": -68.41
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Excursiones Cañón del Atuel",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "TouristTrip", "name": "Descenso del Atuel — Rafting clase II-III" } },
+          { "@type": "Offer", "itemOffered": { "@type": "TouristTrip", "name": "Kayak Valle Grande" } },
+          { "@type": "Offer", "itemOffered": { "@type": "TouristTrip", "name": "Tirolesa del Cañón" } },
+          { "@type": "Offer", "itemOffered": { "@type": "TouristTrip", "name": "Trekking Cañón Norte" } },
+          { "@type": "Offer", "itemOffered": { "@type": "TouristTrip", "name": "Canyoning Atuel Sur" } },
+          { "@type": "Offer", "itemOffered": { "@type": "TouristTrip", "name": "Expedición Completa — Full day multideporte" } }
+        ]
+      },
+      "sameAs": [
+        "https://instagram.com/caudal.expediciones",
+        "https://facebook.com/caudal.expediciones"
+      ],
+      "note": "DEMO Inkbrand — datos ficticios para outreach San Rafael 2026"
+    }
+    </script>
+  </head>
+  <body>
+    <noscript>Este sitio requiere JavaScript para funcionar correctamente.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

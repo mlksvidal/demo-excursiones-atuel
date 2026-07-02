@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+# AI search crawlers — opt-in para visibilidad en ChatGPT, Perplexity, Claude
+User-agent: GPTBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+Sitemap: https://demo-excursiones-atuel.vercel.app/sitemap.xml

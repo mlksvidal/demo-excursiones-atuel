@@ -1,0 +1,34 @@
+# Caudal — Expediciones · Cañón del Atuel
+
+> AVISO: Este es un sitio DEMO con datos ficticios, creado por Inkbrand como outreach de servicios de diseño web para San Rafael, Mendoza. No es un operador turístico real.
+
+## Quiénes somos (ficticio)
+
+Caudal es un operador de excursiones en el Cañón del Atuel, San Rafael, Mendoza, Argentina.
+Ofrecemos rafting, kayak, trekking, tirolesa, canyoning y expediciones full day.
+Todos los guías tienen certificación FETRAM y/o FASA.
+
+## Excursiones disponibles
+
+- Descenso del Atuel — Rafting clase II-III — 3 horas — desde $18.500 ARS/persona
+- Kayak Valle Grande — Kayak individual/doble — 2 horas — desde $12.000 ARS/persona
+- Tirolesa del Cañón — Tirolesa + rappel — 2.5 horas — desde $22.000 ARS/persona
+- Trekking Cañón Norte — Trekking guiado — 5 horas — desde $14.500 ARS/persona
+- Canyoning Atuel Sur — Canyoning técnico — 6 horas — desde $28.000 ARS/persona
+- Expedición Completa — Full day multideporte — 8 horas — desde $42.000 ARS/persona
+
+## Ubicación
+
+Ruta Provincial 173, Cañón del Atuel, San Rafael, Mendoza, Argentina.
+Coordenadas: -34.79, -68.41
+
+## Contacto (ficticio)
+
+Email: reservas@caudal.com.ar
+Teléfono: +54 260 400-0000
+
+## Acerca de este sitio
+
+Sitio demo desarrollado por Inkbrand (inkbrand.com.ar) — agencia de diseño web y software, San Rafael, Mendoza.
+Tecnología: Vite + React + TypeScript + Tailwind CSS v4 + GSAP + Lenis.
+Datos mock: ficticios. Sin backend. Sin sistema de reservas real.

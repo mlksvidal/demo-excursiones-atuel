@@ -1,0 +1,19 @@
+{
+  "name": "Caudal — Expediciones Cañón del Atuel",
+  "short_name": "Caudal",
+  "description": "Operador de excursiones en el Cañón del Atuel. Rafting, kayak, trekking, tirolesa y canyoning. San Rafael, Mendoza.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060610",
+  "theme_color": "#060610",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "lang": "es-AR",
+  "categories": ["travel", "lifestyle"]
+}

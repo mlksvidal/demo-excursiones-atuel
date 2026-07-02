@@ -1,0 +1,298 @@
+{
+  "project": "demo-excursiones-atuel",
+  "version": 1,
+  "schema_version": 2,
+  "created_at": "2026-06-28",
+
+  "inherits_from": "~/Documents/inkbrand-shared/inkbrand-design-system.json",
+  "_inherit_note": "Paleta, tipografía, spacing, motion y layout IDÉNTICOS al sistema Inkbrand. Este archivo solo declara la identidad de marca (nombre, tono, voz) y los asset_specs específicos del rubro turismo aventura. NO sobreescribir tokens del design system heredado.",
+
+  "identity": {
+    "name": "Caudal",
+    "slogan": "El cañón no perdona. Nosotros tampoco desperdiciamos un solo metro.",
+    "tagline_short": "Expediciones · Cañón del Atuel",
+    "tone": "aventura técnica · terreno real · honestidad cuyana · precisión de guía",
+    "personality": ["riguroso", "frontal", "territorial", "activo"],
+    "target": "viajeros entre 22-45 años que buscan aventura real (no resort). Trekkers, kayakistas, ciclistas de montaña y parejas que eligen experiencia sobre confort. Mendoza / San Rafael como destino principal.",
+    "voice": {
+      "formality": 2,
+      "complexity": 2,
+      "character": 2,
+      "emotion": 3,
+      "_note": "Mismo rango que Inkbrand (lab = 2,3,2,3) pero emotion baja a 3 — voz más física y directa, menos metafórica"
+    },
+    "voice_samples": [
+      "El Atuel no se visita. Se atraviesa.",
+      "8 km de río clase III. Sin filtros.",
+      "sistema: activo · condición del río: navegable · plazas: 4 disponibles",
+      "No necesitás experiencia previa. Necesitás querer estar ahí.",
+      "Cada excursión es un protocolo. Cada guía, un instrumento calibrado.",
+      "Terreno validado. Ruta confirmada. Salís mañana.",
+      "El cañón tiene su propio timing. Nosotros lo conocemos.",
+      "Ver el recorrido completo →"
+    ],
+    "voice_patterns": {
+      "micro_copy": "lowercase · puntos medios (·) como separadores · estilo 'estado de campo'",
+      "headings": "verbo en infinitivo o sustantivo geográfico · máximo 5 palabras · sin artículos innecesarios",
+      "descriptions": "dato físico primero (distancia, desnivel, caudal) · condición concreta · metáforas del terreno/agua",
+      "cta": "imperativo activo ('Reservar fecha', 'Ver el recorrido', 'Consultá disponibilidad') · no genérico"
+    }
+  },
+
+  "colors": {
+    "_note": "HEREDA del inkbrand-design-system.json. Mapeo semántico a roles de brand.json schema v2 para compatibilidad con agentes del pipeline.",
+    "primary":    { "hex": "#3B4EFC", "var": "--color-process",   "use": "CTAs principales, links activos, badges de dificultad 'moderado'" },
+    "secondary":  { "hex": "#7B2DFF", "var": "--color-transform", "use": "hover states, detalles activos, badges 'difícil'" },
+    "accent":     { "hex": "#AAFF00", "var": "--color-result",    "use": "precio destacado, badge 'disponible', tag final, punto de marca" },
+    "neutral":    { "hex": "#0E0E1E", "var": "--color-surface",   "use": "cards en dark mode, fondos de sección" },
+    "text_dark":  { "hex": "#09090E", "var": "--color-text",      "use": "texto sobre fondo claro" },
+    "text_light": { "hex": "#E4E4F2", "var": "--color-text",      "use": "texto sobre dark sections" },
+    "_dark_bg":   { "hex": "#060610", "var": "--color-bg",        "use": "background dark mode (sección principal del demo)" }
+  },
+
+  "typography": {
+    "_note": "HEREDA del inkbrand-design-system.json. Self-hosted desde /public/fonts/ (copiado de demo-bodega-experiencia).",
+    "heading": {
+      "family": "Space Grotesk",
+      "weights": ["500", "600", "700"],
+      "source": "self-hosted",
+      "url": "https://fonts.google.com/specimen/Space+Grotesk",
+      "use": "hero title, section titles, nombres de excursiones, nav"
+    },
+    "body": {
+      "family": "Manrope",
+      "weights": ["300", "400", "500"],
+      "source": "self-hosted",
+      "url": "https://fonts.google.com/specimen/Manrope",
+      "use": "descripciones de excursiones, datos de duración/dificultad, body copy"
+    },
+    "accent": {
+      "family": "ui-monospace / SF Mono / Cascadia Code / Fira Code",
+      "weights": ["400"],
+      "source": "system",
+      "use": "status line del hero ('sistema: activo · plazas disponibles: 12'), labels técnicos (altitud, caudal m³/s), numeración de excursiones 01/02/03"
+    }
+  },
+
+  "typography_pair": {
+    "heading": "Space Grotesk",
+    "body": "Manrope",
+    "accent": "monospace system stack",
+    "rationale": "Hereda el par Inkbrand validado. Space Grotesk para headings geográficos cortos y directos. Manrope para descripciones técnicas de terreno (legibilidad larga + peso 300 para densidad de datos). Mono para status lines de campo — refuerza la voz 'expedición técnica'."
+  },
+
+  "mood_vector": {
+    "editorial": 2,
+    "minimal": 3,
+    "luxury": 1,
+    "brutalist": 4,
+    "immersive": 8,
+    "playful": 1,
+    "retro": 0,
+    "industrial": 5,
+    "_note": "Inmersivo alto por scroll storytelling + hero con video/imagen de cañón. Industrial medio por voz técnica + dark palette heredada. Brutalist leve por tipografía directa + layout asimétrico. Anti-luxury: es aventura dura, no resort."
+  },
+
+  "reference_ids": [],
+
+  "anti_patterns_HIGH": [
+    "NO usar Inter, Roboto, Open Sans — usar Space Grotesk/Manrope self-hosted",
+    "NO paleta turquesa/verde agua (#00B4D8, #48CAE4, etc.) — el agua del río aparece en IMÁGENES, no en UI",
+    "NO gradientes suaves tipo 'azul cielo → verde' en backgrounds — mantener dark Inkbrand #060610",
+    "NO cards con border-radius > 0px en layout principal (filosofía angular Inkbrand)",
+    "NO ilustraciones flat-design ni emojis — iconos Lucide vectoriales",
+    "NO imágenes con logo/marca de operador de turismo real (watermarks, logos de COMAHUE, etc.)",
+    "NO hero plano sin media (imagen cañón o video del río son OBLIGATORIOS)",
+    "NO copy tipo resort ('experiencia única', 'confort', 'amenities') — voz de campo y datos físicos",
+    "NO precio en formato '$XX USD' genérico — usar 'desde $X ARS por persona' con moneda local",
+    "NO gradientes de texto agresivos en headings — heredar regla Inkbrand"
+  ],
+
+  "extraction_metadata": {
+    "source": "brand_textual",
+    "confidence": 95,
+    "figma_raster_detected": false,
+    "palette_hex_raw": ["#3B4EFC", "#7B2DFF", "#AAFF00", "#060610", "#0E0E1E", "#E4E4F2"],
+    "typography_inferred_confidence": 100,
+    "awesome_design_md_consulted": [],
+    "inherit_confidence": "total — tokens extraídos verbatim del inkbrand-design-system.json con confidence:alto"
+  },
+
+  "asset_specs": {
+    "hero_background": {
+      "width": 1920,
+      "height": 1080,
+      "format": "JPG",
+      "variants": ["desktop_1920x1080", "mobile_768x1024"],
+      "treatment": "dark overlay Inkbrand — aplicar filtro oscuro CSS (background-blend-mode: multiply + rgba(6,6,16,0.55)) para mantener legibilidad del texto blanco sobre imagen",
+      "content": "Vista aérea del Cañón del Atuel — paredes rocosas verticales color ocre/rojo, río turquesa visible en el fondo, cielo despejado mendocino. SIN personas. SIN logos. SIN watermarks.",
+      "search_terms": "Unsplash/Pexels: 'Atuel canyon argentina' · 'mendoza canyon river aerial' · 'canyon river argentina aerial'"
+    },
+    "hero_foreground": {
+      "width": 1920,
+      "height": 1080,
+      "format": "JPG",
+      "content": "Raft en rapids con personas (ángulo bajo, acción real). Si no disponible free-comercial sin watermark, usar imagen del cañón desde la orilla.",
+      "treatment": "mismo dark overlay que hero_background — consistencia dark Inkbrand"
+    },
+    "excursion_card_rafting": {
+      "width": 800,
+      "height": 600,
+      "format": "JPG",
+      "content": "Rafting clase III en río andino turquesa. Ángulo frontal, agua salpicando. SIN logos operadores.",
+      "treatment": "slight darkening en esquinas (vignette sutil) para legibilidad de texto de card"
+    },
+    "excursion_card_kayak": {
+      "width": 800,
+      "height": 600,
+      "format": "JPG",
+      "content": "Kayak individual en río de montaña con paredes rocosas de fondo. Agua turquesa visible.",
+      "treatment": "vignette sutil"
+    },
+    "excursion_card_tirolesa": {
+      "width": 800,
+      "height": 600,
+      "format": "JPG",
+      "content": "Tirolesa sobre cañón o río. Perspectiva de altura. Vacío visual en la composición que transmita adrenalina.",
+      "treatment": "vignette sutil"
+    },
+    "excursion_card_trekking": {
+      "width": 800,
+      "height": 600,
+      "format": "JPG",
+      "content": "Sendero de trekking en cañón de roca seca, luz dura mediodía mendocina. Perspectiva de corredor de roca.",
+      "treatment": "vignette sutil"
+    },
+    "excursion_card_canyoning": {
+      "width": 800,
+      "height": 600,
+      "format": "JPG",
+      "content": "Rappel en cascada o pared húmeda. Agua activa en primer plano.",
+      "treatment": "vignette sutil"
+    },
+    "galeria_panoramica": {
+      "width": 1600,
+      "height": 900,
+      "format": "JPG",
+      "variants": 6,
+      "content": "Panorámicas del cañón, Valle Grande (dique), río Atuel en distintas épocas/luces. Diversidad visual para filtros de galería (agua / montaña / aventura).",
+      "treatment": "dark overlay consistente — color-dark #0D0D14 en blend mode al 40%"
+    }
+  },
+
+  "prompt_ingredients": {
+    "style_tags": [
+      "dark adventure editorial",
+      "andean canyon landscape",
+      "technical outdoor photography",
+      "high contrast nature",
+      "cuyo argentina terrain",
+      "turquoise river patagonian style",
+      "raw landscape no people",
+      "dramatic rock formations",
+      "adventure sports documentary"
+    ],
+    "photo_style": "Documentary outdoor photography, natural harsh mendocino light, high contrast between terracotta canyon walls and turquoise water, no filters or oversaturation, no watermarks or logos of operators, raw and authentic feel, dark treatment applied via CSS overlay",
+    "logo_style": "Wordmark 'Caudal' en Space Grotesk weight 700, con punto de acento en color #AAFF00 (mismo sistema que logo Inkbrand). Versión horizontal y cuadrada. Sin iconografía de agua literal — el agua la aportan las imágenes. Clean, angular, sin border-radius.",
+    "avoid_global": "watermark, text overlay, logo operador turismo, UI elements, borders, frame, cartoon, 3D render, stock corporate, people smiling at camera, resort aesthetics, tropical colors, generic mountain silhouettes, emoji, cheerful flat illustration, gradient sky"
+  },
+
+  "excursiones_mock": [
+    {
+      "id": "exc-001",
+      "nombre": "Descenso del Atuel",
+      "tipo": "agua",
+      "modalidad": "Rafting clase II-III",
+      "duracion": "3 horas",
+      "dificultad": "moderado",
+      "precio_desde": 18500,
+      "moneda": "ARS",
+      "por": "persona",
+      "grupo_min": 4,
+      "grupo_max": 8,
+      "incluye": ["guía certificado FETRAM", "equipo completo (chaleco, casco, remo)", "hidratación en ruta", "transfer desde San Rafael ciudad"],
+      "descripcion_corta": "8 km de río clase III por el cañón. El recorrido más completo del Atuel.",
+      "tag_color": "process"
+    },
+    {
+      "id": "exc-002",
+      "nombre": "Kayak Valle Grande",
+      "tipo": "agua",
+      "modalidad": "Kayak individual / doble",
+      "duracion": "2 horas",
+      "dificultad": "iniciante",
+      "precio_desde": 12000,
+      "moneda": "ARS",
+      "por": "persona",
+      "grupo_min": 2,
+      "grupo_max": 10,
+      "incluye": ["kayak + remos + flotador", "instrucción básica (20 min)", "guía en kayak de soporte"],
+      "descripcion_corta": "Lago artificial de 40 km². Técnica básica, vistas del cañón desde el agua.",
+      "tag_color": "process"
+    },
+    {
+      "id": "exc-003",
+      "nombre": "Tirolesa del Cañón",
+      "tipo": "aventura",
+      "modalidad": "Tirolesa + rappel",
+      "duracion": "2.5 horas",
+      "dificultad": "moderado",
+      "precio_desde": 22000,
+      "moneda": "ARS",
+      "por": "persona",
+      "grupo_min": 2,
+      "grupo_max": 6,
+      "incluye": ["arnés certificado", "guía verticales FASA", "foto de acción incluida", "briefing técnico pre-actividad"],
+      "descripcion_corta": "120 metros de vuelo sobre el río. Salida en rappel desde pared de roca.",
+      "tag_color": "transform"
+    },
+    {
+      "id": "exc-004",
+      "nombre": "Trekking Cañón Norte",
+      "tipo": "montaña",
+      "modalidad": "Trekking guiado",
+      "duracion": "5 horas",
+      "dificultad": "moderado",
+      "precio_desde": 14500,
+      "moneda": "ARS",
+      "por": "persona",
+      "grupo_min": 2,
+      "grupo_max": 12,
+      "incluye": ["guía de montaña matrícula Mendoza", "mapa del recorrido", "almuerzo de campo", "kit primeros auxilios"],
+      "descripcion_corta": "14 km ida y vuelta. Desnivel 480m. Vista aérea del cañón desde la cornisa norte.",
+      "tag_color": "result"
+    },
+    {
+      "id": "exc-005",
+      "nombre": "Canyoning Atuel Sur",
+      "tipo": "aventura",
+      "modalidad": "Canyoning técnico",
+      "duracion": "6 horas",
+      "dificultad": "difícil",
+      "precio_desde": 28000,
+      "moneda": "ARS",
+      "por": "persona",
+      "grupo_min": 3,
+      "grupo_max": 6,
+      "incluye": ["neopreno 3mm", "equipo de rappel completo", "guía verticales FASA nivel 2", "almuerzo + hidratación", "rescate incluido en precio"],
+      "descripcion_corta": "Rappel + toboganes naturales + pozas. El sector sur es terreno no turístico.",
+      "tag_color": "transform"
+    },
+    {
+      "id": "exc-006",
+      "nombre": "Expedición Completa",
+      "tipo": "aventura",
+      "modalidad": "Full day multideporte",
+      "duracion": "8 horas",
+      "dificultad": "moderado-difícil",
+      "precio_desde": 42000,
+      "moneda": "ARS",
+      "por": "persona",
+      "grupo_min": 4,
+      "grupo_max": 8,
+      "incluye": ["rafting clase II-III (mañana)", "trekking cornisa (mediodía)", "tirolesa o canyoning (tarde)", "almuerzo de campo + cena en San Rafael", "transfer completo", "foto + video del día"],
+      "descripcion_corta": "Todo el cañón en un día. El formato de mayor densidad de experiencia.",
+      "tag_color": "result"
+    }
+  ]
+}

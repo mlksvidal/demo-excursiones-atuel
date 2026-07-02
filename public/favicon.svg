@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- Caudal favicon: wordmark "C" en Space Grotesk con punto de acento lima -->
+  <rect width="32" height="32" fill="#060610"/>
+  <text
+    x="5"
+    y="24"
+    font-family="'Space Grotesk', system-ui, sans-serif"
+    font-weight="700"
+    font-size="22"
+    fill="#E4E4F2"
+    letter-spacing="-1"
+  >C</text>
+  <circle cx="26" cy="8" r="3.5" fill="#C8FF00"/>
+</svg>
